@@ -4,6 +4,7 @@ collection: projects
 permalink: /projects/flexible-terrain-erosion/
 order: 2
 excerpt: "One erosion method for height fields, voxel grids, material layers, and implicit terrain."
+hidden: true
 ---
 
 <figure>

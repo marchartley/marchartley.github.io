@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Research projects"
+title: "Small projects"
 permalink: /projects/
 author_profile: true
 ---
@@ -10,6 +10,8 @@ author_profile: true
 
 {% assign projects = site.projects | sort: "order" %}
 {% for post in projects %}
-  {% include archive-single.html %}
-{% endfor %}
+  {% unless post.display == false or post.hidden == true%}
+    {% include archive-single.html %}
+  {% endunless %}
+ {% endfor %}
 

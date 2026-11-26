@@ -4,6 +4,7 @@ collection: projects
 permalink: /projects/coral-reef-generation/
 order: 1
 excerpt: "Interactive tools for sketching reef islands and populating underwater terrain with coral colonies."
+hidden: true
 ---
 
 <figure>

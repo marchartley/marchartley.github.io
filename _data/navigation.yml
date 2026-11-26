@@ -1,8 +1,5 @@
 # Main navigation
 main:
-  # - title: "Projects"
-    # url: /projects/
-
   - title: "Publications"
     url: /publications/
 
@@ -17,3 +14,6 @@ main:
 
   - title: "Random"
     url: /random/
+
+  - title: "Small projects"
+    url: /projects/

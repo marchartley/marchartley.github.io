@@ -4,6 +4,7 @@ collection: projects
 permalink: /projects/synthetic-seabeds-for-sonar/
 order: 3
 excerpt: "Master’s internship on generating underwater terrains for training a sonar-image-to-depth model."
+hidden: true
 ---
 
 The project explored how to generate virtual seabeds to train a model that estimates depth from sonar images. A synthetic scene supplies reference depths that can be paired with simulated observations during training.
