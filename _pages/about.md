@@ -14,7 +14,7 @@ I work on procedural modeling, terrain generation, and simulation for computer g
 
 In my [doctoral research]({{ '/publication/Thesis' | relative_url }}), I developed interactive tools for generating coral reef environments and simulating erosion across different terrain representations. I'm interested in how users can steer procedural tools and predict the effects of their edits.
 
-My paper [*Flexible terrain erosion*]({{ '/publication/Flexible-terrain-erosion' | relative_url }}) received the CGI 2024 Best Student Paper Award while [*A low-cost machine learning process for gait measurement using biomechanical sensors*]({{ '/publication/A-low-cost-machine-learning-process-for-gait-measurement-using-biomechanical-sensors.md' | relative_url }}) received the IMEKO 2021 Best Student Paper Award. 
+My paper [*Flexible terrain erosion*]({{ '/publication/Flexible-terrain-erosion' | relative_url }}) received the CGI 2024 Best Student Paper Award while [*A low-cost machine learning process for gait measurement using biomechanical sensors*]({{ '/publication/A-low-cost-machine-learning-process-for-gait-measurement-using-biomechanical-sensors' | relative_url }}) received the IMEKO 2021 Best Student Paper Award. 
 
 I held a teaching and thesis appointment (MCE) at the University of Montpellier from October 2021 to August 2024, teaching and research appointment (ATER) at Polytech Montpellier from November 2024 to August 2025, and at the University of Montpellier from November 2025 to August 2026.
 
