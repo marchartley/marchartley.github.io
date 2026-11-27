@@ -2,9 +2,9 @@
 title: "Coral reef and island generation"
 collection: projects
 permalink: /projects/coral-reef-generation/
-order: 1
+order: 6
 excerpt: "Interactive tools for sketching reef islands and populating underwater terrain with coral colonies."
-hidden: true
+# hidden: true
 ---
 
 <figure>
@@ -14,4 +14,6 @@ hidden: true
 
 I developed methods for generating coral reef islands from sketches and explored how to populate underwater terrain with coral colonies. The island editor updates the terrain as the user sketches. The colony model uses local conditions such as depth and water current to determine where different corals can grow.
 
-[Doctoral thesis]({{ '/publication/Thesis' | relative_url }}) · [J.FIG 2023 talk]({{ '/talks/jfig-2023' | relative_url }})
+This work is still unpublished.
+
+[Doctoral thesis]({{ '/publication/Thesis' | relative_url }}) <!-- · [J.FIG 2023 talk]({{ '/talks/jfig-2023' | relative_url }}) -->

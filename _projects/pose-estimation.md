@@ -2,7 +2,7 @@
 title: "Pose Estimation"
 collection: projects
 permalink: /projects/pose-estimation-project/
-order: 1
+order: 2
 excerpt: "A project for teaching an intuition for ML. The case of body pose estimation."
 ---
 

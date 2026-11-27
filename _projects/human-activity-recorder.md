@@ -2,13 +2,24 @@
 title: "Human activity recorder"
 collection: projects
 permalink: /projects/mesure_activite_humaine/
-order: 1
+order: 4
 excerpt: "M2 internship project"
 ---
 
 My Master 2 internship at LISTIC was pretty fun! Here I proposed a software for mesuring quite a lot of features about people walking in front of a RGB-D camera. 
 
+
+<figure>
+  <img src="{{ '/images/projects/mesure-activite-humaine-setup.png' | relative_url }}" alt="Setup of this project for mesuring human gait through passive infrared sensor." style="width: 50%;">
+  <figcaption>Setup of this project for mesuring human gait through Passive InfraRed (PIR) sensor, with a training on a RGB-D camera.</figcaption>
+</figure>
 This is the code that directly resulted in the publication [*A low-cost machine learning process for gait measurement using biomechanical sensors*]({{ '/publication/A-low-cost-machine-learning-process-for-gait-measurement-using-biomechanical-sensors' | relative_url }}), and some unpublished works. 
+
+
+<figure>
+  <img src="{{ '/images/projects/mesure-activite-humaine-best_results_cnn.png' | relative_url }}" alt="Results of experiments on predicting human gait through PIR sensors using CNN models">
+  <figcaption>Example of results of experiments on predicting human gait through PIR sensors using CNN models. These results have never been published yet. </figcaption>
+</figure>
 
 The repository is huge and I did not take the time to sort it after the internship. If you want, there aremanuals for installing things on a Jetson, different body pose estimators, pre and post treatment for data collection through Raspberry Pi, a human face identification model, an action classifier, a full ELAN-inspired interface for training models, with integrted 2D and 3D recording of cameras and skeletons. 
 

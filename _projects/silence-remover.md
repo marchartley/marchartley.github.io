@@ -2,7 +2,7 @@
 title: "Silence remover"
 collection: projects
 permalink: /projects/silence-remover/
-order: 1
+order: 3
 excerpt: "Did you stutter? I have a solution for you!"
 ---
 
