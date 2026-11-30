@@ -1,23 +1,25 @@
 ---
-title: "Human activity recorder"
+title: Human activity recorder
 collection: projects
 permalink: /projects/mesure_activite_humaine/
 order: 4
-excerpt: "M2 internship project"
+excerpt: M2 internship project
+teaser: /images/projects/mesure-activite/mesure-activite-humaine-setup.png
+tags: [Biomechanics, Video processing, Point clouds, Machine learning, Deep learning, IoT, RGB-D, RealSense, Wavelet Transform]
 ---
 
 My Master 2 internship at LISTIC was pretty fun! Here I proposed a software for mesuring quite a lot of features about people walking in front of a RGB-D camera. 
 
 
 <figure>
-  <img src="{{ '/images/projects/mesure-activite-humaine-setup.png' | relative_url }}" alt="Setup of this project for mesuring human gait through passive infrared sensor." style="width: 50%;">
+  <img src="{{ '/images/projects/mesure-activite/mesure-activite-humaine-setup.png' | relative_url }}" alt="Setup of this project for mesuring human gait through passive infrared sensor." style="width: 50%;">
   <figcaption>Setup of this project for mesuring human gait through Passive InfraRed (PIR) sensor, with a training on a RGB-D camera.</figcaption>
 </figure>
 This is the code that directly resulted in the publication [*A low-cost machine learning process for gait measurement using biomechanical sensors*]({{ '/publication/A-low-cost-machine-learning-process-for-gait-measurement-using-biomechanical-sensors' | relative_url }}), and some unpublished works. 
 
 
 <figure>
-  <img src="{{ '/images/projects/mesure-activite-humaine-best_results_cnn.png' | relative_url }}" alt="Results of experiments on predicting human gait through PIR sensors using CNN models">
+  <img src="{{ '/images/projects/mesure-activite/mesure-activite-humaine-best_results_cnn.png' | relative_url }}" alt="Results of experiments on predicting human gait through PIR sensors using CNN models">
   <figcaption>Example of results of experiments on predicting human gait through PIR sensors using CNN models. These results have never been published yet. </figcaption>
 </figure>
 

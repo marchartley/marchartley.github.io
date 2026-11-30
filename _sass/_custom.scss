@@ -1,0 +1,51 @@
+.col {
+    // float: left;
+    display: inline-block;
+    vertical-align: middle;
+
+&-1 {
+    width: 8%;
+}
+&-2 {
+    width: 16%;
+}
+&-3 {
+    width: 25%;
+}
+&-4 {
+    width: 33%;
+}
+&-5 {
+    width: 41%;
+}
+&-6 {
+    width: 50%;
+}
+&-7 {
+    width: 58%;
+}
+&-8 {
+    width: 66%;
+}
+&-9 {
+    width: 75%;
+}
+&-10 {
+    width: 83%;
+}
+&-11 {
+    width: 91%;
+}
+&-12 {
+    width: 100%;
+}
+
+}
+
+.small-teaser {
+    object-fit: cover;
+    height: 100px;
+    width: 100px;
+    border-radius: 5%;
+    box-shadow: #0000005c 2px 2px 13px;
+}

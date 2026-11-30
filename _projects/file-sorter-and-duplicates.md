@@ -1,9 +1,10 @@
 ---
-title: "File sorter and duplicates remover"
+title: File sorter and duplicates remover
 collection: projects
 permalink: /projects/file-sorter-and-duplicates/
 order: 3.5
-excerpt: "Small python that may be useful"
+excerpt: Small python that may be useful
+tags: [GUI, Filesystem, User interaction, Hashing]
 ---
 
 So... long story short: I wrote a `rm -rf /*` command instead of `rm -rf ./*`. Ahah funny, right? That's like 4 pixels different and yet... 
@@ -15,7 +16,7 @@ Well I used Photorec to find some files in my drive, but these files are stored 
 <a href="https://github.com/marchartley/file-sorter/"><img src="https://img.shields.io/badge/Go_to_the-repo-blue?logo=github" alt="GitHub tag"></a>
 
 <figure>
-  <img src="{{ '/images/projects/file-sort-1.png' | relative_url }}" alt="Sorting files" style="width: 50%">
-  <img src="{{ '/images/projects/file-sort-2.png' | relative_url }}" alt="Finding duplicates" style="width: 50%">
+  <img src="{{ '/images/projects/file-sort/file-sort-1.png' | relative_url }}" alt="Sorting files" style="width: 50%">
+  <img src="{{ '/images/projects/file-sort/file-sort-2.png' | relative_url }}" alt="Finding duplicates" style="width: 50%">
   <figcaption>Sorting files, and finding and deleting duplicates.</figcaption>
 </figure>

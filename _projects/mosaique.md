@@ -1,9 +1,11 @@
 ---
-title: "Mosaique generator"
+title: Mosaique generator
 collection: projects
 permalink: /projects/mosaique/
 order: 0
-excerpt: "Tiling a photo with lots of photos."
+excerpt: Tiling a photo with lots of photos.
+tags: [Python, Fast Fourier Transform, Orthogonal Matching Pursuit, Image Processing, Color-space distances]
+teaser: /images/projects/mosaique/profile-lowres-omp.png
 ---
 
 Years ago, I made this little script that, given a large dataset of image, creates a palette. Then, given a single image, it tiles it with the larger dataset, creating these funny "look at the old picture of you but if you get closer it's many souvenirs"-ish picture. 
@@ -12,7 +14,7 @@ Years ago, I made this little script that, given a large dataset of image, creat
 
 EDIT: Ok so I went back to this project. With current technology, current knowledge, etc. So let's get over this. 
 
-First, what is this project? In a sense, this is a kind of sparse representation / compression algorithm (lossful) for multi-dimensional images. Why is that? We have an image with $NxMxC$ pixels. We downsample it to be $nxm$ pixels with an label.
+First, what is this project? In a sense, this is a kind of sparse representation / compression algorithm (lossful) for multi-dimensional images. Why is that? We have an image with \\(N \times M \times C\\) pixels. We downsample it to be \\(n \times m\\) pixels with an label.
 
 It was initially using the mean RGB color of a block of pixel to be replaced with the tile (an image of a dataset) which have the closest mean RGB color. Then I upgraded it a bit to have new cost functions like avoiding to have identical tiles next to each other, or overusing a tile.
 

@@ -12,8 +12,23 @@
   {% assign title = post.title %}
 {% endif %}
 
+{% if post.tags.size > 0 %}
+  {% assign tags = post.tags %}
+{% else %}
+  {% assign tags = [] %}
+{% endif %}
+
+{% if post.teaser %}
+  {% assign post_teaser = post.teaser %}
+{% else %}
+  {% assign post_teaser = "" %}
+{% endif %}
+
 <div class="{{ include.type | default: "list" }}__item">
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+
+
+    <div class="{% if post_teaser != "" %}col col-10{% endif %}">
     {% if include.type == "grid" and teaser %}
       <div class="archive__item-teaser">
         <img src=
@@ -66,7 +81,22 @@
       <p>Download <a href="{{ post.slidesurl }}">Download Slides</a></p></p>
     {% endif %}
 
+    {% if tags != [] %}
+      <span class="small">Tags: </span>
+      {% for tag in tags %}
+        <div class="btn btn--small btn--blue btn--disabled">{{ tag }}</div>
+      {% endfor %}
+    {% endif %}
+
     {% include publication-links.html publication=post %}
 
+
+    </div>
+
+    {% if post_teaser != "" %}
+      <a class="col col-2" href="{{ post.link }}">
+        <img src="{{ post_teaser | prepend: base_path }}" alt="" class="small-teaser">
+      </a>
+    {% endif %}
   </article>
 </div>

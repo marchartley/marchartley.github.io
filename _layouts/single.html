@@ -44,6 +44,14 @@ layout: default
         </header>
       {% endunless %}
 
+
+      <div class="page__meta">
+        {% if site.data.ui-text[site.locale].meta_label %}
+          <h4 class="page__meta-title">{{ site.data.ui-text[site.locale].meta_label }}</h4>
+        {% endif %}
+        {% include page__taxonomy.html %}
+      </div>
+
       <section class="page__content" itemprop="text">
         {{ content }}
 
@@ -76,7 +84,6 @@ layout: default
       </footer>
 
       {% if page.share %}{% include social-share.html %}{% endif %}
-
   
 
       {% include post_pagination.html %}

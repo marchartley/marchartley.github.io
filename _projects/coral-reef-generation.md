@@ -1,10 +1,11 @@
 ---
-title: "Coral reef and island generation"
+title: Coral reef and island generation
 collection: projects
 permalink: /projects/coral-reef-generation/
 order: 6
-excerpt: "Interactive tools for sketching reef islands and populating underwater terrain with coral colonies."
-# hidden: true
+excerpt: Interactive tools for sketching reef islands and populating underwater terrain with coral colonies.
+teaser: /images/projects/coral-reef.jpg
+tags: [Procedural generation, 3D modeling, Deep-learning, Conditional GAN, Sketching, Island generation]
 ---
 
 <figure>

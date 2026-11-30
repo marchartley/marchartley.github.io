@@ -1,10 +1,11 @@
 ---
-title: "Particle-based terrain erosion"
+title: Particle-based terrain erosion
 collection: projects
 permalink: /projects/flexible-terrain-erosion/
 order: 5
-excerpt: "One erosion method for height fields, voxel grids, material layers, and implicit terrain."
-# hidden: true
+excerpt: One erosion method for height fields, voxel grids, material layers, and implicit terrain.
+teaser: /images/projects/terrain-erosion.jpg
+tags: [Physically-based erosion simulation, Particle systems, 3D erosion]
 ---
 
 <figure>
