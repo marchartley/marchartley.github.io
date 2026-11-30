@@ -94,8 +94,8 @@
     </div>
 
     {% if post_teaser != "" %}
-      <a class="col col-2" href="{{ post.link }}">
-        <img src="{{ post_teaser | prepend: base_path }}" alt="" class="small-teaser">
+      <a class="col col-2" href="{{ base_path }}{{ post.url }}">
+        <img src="{{ post_teaser | prepend: base_path }}" alt="Teaser for {{ title }}" class="small-teaser">
       </a>
     {% endif %}
   </article>
