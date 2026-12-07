@@ -15,4 +15,9 @@ I defended this PhD thesis in computer science at the University of Montpellier 
 
 Testing underwater robots at sea is costly, and mission conditions can be difficult to reproduce. I developed interactive tools for building virtual test environments. The methods cover generating coral reef islands from sketches with cGANs, placing coral colonies according to local environmental conditions using Environmental Objects, and simulating terrain erosion with particle systems.
 
+
+[I'll leave the GitHub here](https://github.com/marchartley/generation-terrain-procedural-public) if you  want to access the source code of the prototype software I developed during this thesis. 
+
+<a href="https://github.com/marchartley/generation-terrain-procedural-public/"><img src="https://img.shields.io/badge/Go_to_the-repo-blue?logo=github" alt="GitHub tag"></a>
+
 <!-- [Research projects]({{ '/projects/' | relative_url }}) -->

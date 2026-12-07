@@ -19,3 +19,8 @@ halurl: "https://hal.science/hal-04603075"
 We developed a particle-based erosion method that works with height fields, voxel grids, material layers, and implicit surfaces. The method models material removal, transport, and deposition separately from the fluid simulation. A fluid simulation can be given as an external velocity field guiding individual particles, which lets users control how erosion develops across the terrain.
 
 **CGI 2024 Best Student Paper Award.** [Conference presentation]({{ '/talks/flexible-terrain-erosion' | relative_url }})
+
+
+[I'll leave a GitHub here](https://github.com/marchartley/generation-terrain-procedural-public) if you  want to access the source code of the prototype software I developed during this thesis. Inside we can find the flexible erosion part, but it is mixed with possibly hundreds of other prototypes we tried, or unpublished works.
+
+<a href="https://github.com/marchartley/generation-terrain-procedural-public/"><img src="https://img.shields.io/badge/Go_to_the-repo-blue?logo=github" alt="GitHub tag"></a>
