@@ -12,8 +12,8 @@ main:
   - title: "CV"
     url: /cv/
 
+  - title: "Personal projects"
+    url: /projects/
+
   - title: "Random"
     url: /random/
-
-  - title: "Small projects"
-    url: /projects/
