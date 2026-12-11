@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Small projects"
+title: "Personal projects"
 permalink: /projects/
 author_profile: true
 ---
